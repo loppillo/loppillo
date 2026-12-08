@@ -9,22 +9,26 @@ Me apasiona el diseño de **backend escalable**, el desarrollo de **frontend mod
 
 ### 🚀 Tecnologías Principales
 
-<p align="left">
-  <img src="https://shields.io" alt="NestJS" />
-  <img src="https://shields.io" alt="NodeJS" />
-  <img src="https://shields.io" alt="TypeScript" />
-  <img src="https://shields.io" alt="React" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="PostgreSQL" />
-  <img src="https://shields.io" alt="Docker" />
-</p>
+## Frontend
 
+Angular,HTML5,css,scss,Bootstrap core.
 
----
+## Backend
+
+Java,js,nestjs python.
+
+## Infraestructura 
+
+Docker,Github actions,portainer.
+
+## code versión
+
+git.github.
+
 
 ### ⭐ Proyecto Estrella
 
-#### 🏫 [Academic-Core-API](https://github.com) <!-- Puedes cambiar el nombre y enlace por el real -->
+#### 🏫 Encuesta Clima en el aula.
 > Sistema robusto e inteligente diseñado para la gestión académica, reportes automatizados y control de accesos.
 
 * 🔐 **Autenticación avanzada:** Control de acceso basado en roles (RBAC) y restricciones por regiones geográficas integrado en NestJS.
